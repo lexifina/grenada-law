@@ -1,0 +1,1 @@
+An Act to regulate the holding of land by aliens and companies under alien control. [Amended by Act No. 29 of 1968, Act No. 6 of 1972, Act No. 31 of 1972,Act No. 16 of 1983, Act No. 6 of 1987, Act No. 37 of 1998, Act No. 8 of 2007, Act No. 18 of 2007, Act No. 6 of 2009.] [1st April, 1922.]
