@@ -1,0 +1,1 @@
+An Act to facilitate the sub-division of land into parts that are to be owned individually and parts that are to be owned in common, and to provide for connected matters. [Act No. 24 of 1978 amended by Act No. 78 of 1979.] [12th October, 1979.]
