@@ -1,0 +1,1 @@
+An Act to make new provisions with respect to the control of narcotic drugs, psychotropic substances and other substances known to be used in the manufacture of narcotic drugs and psychotropic substances; to create new offences with respect to drug trafficking, and for purposes connected therewith. [Act No. 7 of 1992 amended by SRO 16 of 2011.] [15th April, 1992.] Preliminary
