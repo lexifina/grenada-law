@@ -1,0 +1,1 @@
+An Act to regulate the brewing of beer and to impose certain duties thereon. [Act No. 27 of 1960 amended by Act No. 11 of 1961, Act No. 4 of 1973, Act No. 4 of 1981, Act No. 8 of 2004.] [12th November, 1960.]
