@@ -1,0 +1,1 @@
+An Act to make new provision for the delivery of education services in Grenada, by both the public and the private sectors, and for related matters. [Act No. 21 of 2002 amended by Act No. 11 of 2003.] Education Act – Subsidiary Legislation [4th April, 2005.] Preliminary
