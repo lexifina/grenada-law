@@ -1,0 +1,1 @@
+An Act relating to citizenship. [Act No. 12 of 1976 amended by Act No. 11 of 1977, Act No. 44 of 1980, Act No. 17 of 1984, Act No. 39 of 1991, Act No. 31 of 1996, Act No. 19 of 1997, Act No. 36 of 1998, Act No. 26 of 1999, Act No. 40 of 2000, Act No. 31 of 2002.] [5th November, 1976.] Preliminary
