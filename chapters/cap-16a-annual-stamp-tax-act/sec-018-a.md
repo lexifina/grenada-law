@@ -1,0 +1,2 @@
+# 18A. Bailiff’s receipts
+On payment of the stamp tax due and the expenses incurred thereon, the bailiff shall give acquaintances under his or her hand unto the persons who pay the same on numbered (counterfoil) receipt forms with which the bailiff shall be supplied by the Comptroller and shall pay over to the Comptroller daily or at such other times as the Comptroller may direct, all monies received by him or her under this Act.
