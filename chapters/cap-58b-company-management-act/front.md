@@ -1,0 +1,1 @@
+An Act to make provision with respect to the licensing and regulation of companies engaged in the management of other companies. [Act No. 38 of 1996 amended by Act No. 11 of 2001, Act No. 2 of 2002.] [10th July, 1997.] Preliminary
