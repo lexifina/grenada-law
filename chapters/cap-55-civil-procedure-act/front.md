@@ -1,0 +1,1 @@
+An Act relating to the practice in civil proceedings in the High Court and in the Magistrates’ Courts. [Amended by Act No. 25 of 1969, SI No. 2 of 1970, Act No. 5 of 1971, SI No. 1 of 1972, Act No. 15 of 1990.] [27th November, 1882.] Preliminary
