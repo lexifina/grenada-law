@@ -1,0 +1,1 @@
+An Act for simplifying the practice of conveyancing and for shortening certain legal documents, and for amending in various particulars the law of property, and for other purposes. [Amended by Act No. 14 of 2011.] [26th May, 1897.]
