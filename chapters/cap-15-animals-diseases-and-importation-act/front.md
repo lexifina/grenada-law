@@ -1,0 +1,1 @@
+An Act to control the importation of animals, birds, reptiles and insects, and to regulate the treatment and disposal of animals which are suffering or are suspected to be suffering from disease, and for connected matters. [Cap. 15 of 1958 amended by SRO 37 of 1960, SRO 27 of 1964, Act No. 10 of 1990, SRO 9 of 1991, Act No. 9 of 1991.] [1st August, 1953.] Preliminary
