@@ -12,6 +12,9 @@
    (sec-NNN.md) and per Schedule (schedule-N.md), numbering and margin notes as in the XML.
 3. With --notes: constitution/notes.json (the edition's source and commencement notes, and the transitional
    provisions it prints as "Omitted as spent") and one line about it in constitution/README.md.
+4. foreign/united-kingdom/1889-interpretation-act/: the Interpretation Act 1889 (52 & 53 Vict. c. 63) as enacted, named
+   in s. 111(12) and (15). legislation.gov.uk publishes it only as a page scan; the text was transcribed from that scan
+   and proof-read, so it is not regenerated here: tools/constitution/ukscan.py checks it word by word against a fresh OCR.
 Standard library only.
 """
 import argparse, hashlib, os, re, subprocess, urllib.request
