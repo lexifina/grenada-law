@@ -10,6 +10,8 @@
    enacted, named by sections 94 and 100 of the Constitution, from legislation.gov.uk (Crown copyright, Open
    Government Licence): https://www.legislation.gov.uk/ukpga/Geo6/11-12/56/enacted/data.xml, one file per section
    (sec-NNN.md) and per Schedule (schedule-N.md), numbering and margin notes as in the XML.
+3. With --notes: constitution/notes.json (the edition's source and commencement notes, and the transitional
+   provisions it prints as "Omitted as spent") and one line about it in constitution/README.md.
 Standard library only.
 """
 import argparse, hashlib, os, re, subprocess, urllib.request
@@ -140,6 +142,30 @@ def act(src):
     return folder, len(secs)
 
 
+NOTES = {
+    "status": [
+        {"provision": "Transitional provision 1(3)", "state": "spent", "by": "Revised edition (Cap. 128A): \"Omitted as spent\"", "date": "", "source": CAP},
+        {"provision": "Transitional provision 2 (Parliament)", "state": "spent", "by": "Revised edition (Cap. 128A): \"Omitted as spent\"", "date": "", "source": CAP},
+        {"provision": "Transitional provision 3 (First Cabinet)", "state": "spent", "by": "Revised edition (Cap. 128A): \"Omitted as spent\"", "date": "", "source": CAP},
+    ],
+    "notes": [
+        {"provision": "Grenada Constitution Act (whole)", "note": "[S.I. 2155 of 1973.] [7th February, 1974.]", "source": CAP},
+        {"provision": "Section 1(2) of the Act; section 2(2) of the Act", "note": "This Act came into force on 7th February, 1974; the Constitution set out in the Schedule comes into force on the 7th day of February, 1974.", "source": CAP},
+    ],
+}
+NOTES_LINE = ('Notes from the revised edition (source and commencement notes; transitional provisions omitted as spent): '
+              '[notes.json](notes.json). Enacting sections 1-2 of Cap. 128A: [enacting-act/](enacting-act/README.md).')
+
+
+def notes():
+    import json
+    write(os.path.join(ROOT, 'constitution', 'notes.json'), json.dumps(NOTES, ensure_ascii=False, indent=2) + '\n')
+    r = os.path.join(ROOT, 'constitution', 'README.md')
+    t = open(r, encoding='utf-8').read()
+    if NOTES_LINE not in t:
+        write(r, t.rstrip('\n') + '\n\n' + NOTES_LINE + '\n')
+
+
 def commit(paths, author, date, msg):
     name, mail = author[:-1].split(' <')
     env = dict(os.environ, GIT_AUTHOR_NAME=name, GIT_AUTHOR_EMAIL=mail, GIT_AUTHOR_DATE=date,
@@ -154,8 +180,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', required=True)
     ap.add_argument('--commit', action='store_true')
+    ap.add_argument('--notes', action='store_true', help='only constitution/notes.json and its README line')
     a = ap.parse_args()
     os.makedirs(a.src, exist_ok=True)
+    if a.notes:
+        notes()
+        if a.commit:
+            commit(['constitution/notes.json', 'constitution/README.md'], 'Laws of Grenada revised edition <cap-128a-notes@laws.gov.gd.invalid>',
+                   '1974-02-07T12:00:00-0400', 'Constitution: revised-edition notes (notes.json)\n\nSource and commencement notes '
+                   'of Cap. 128A and the transitional provisions the edition omits as spent.\n\nIn-force: 1974-02-07\n'
+                   'Source: %s\nKind: documentation\n' % CAP)
+        return
     f, n = act(a.src); print('act', n)
     if a.commit:
         commit(['constitution/enacting-act'], 'Grenada Constitution Order 1973 <si-1973-2155@laws.gov.gd.invalid>',

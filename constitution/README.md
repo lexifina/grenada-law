@@ -124,3 +124,5 @@ Const. · 1 versions, from 1974-02-07 (latest in force: 1974-02-07) · <https://
 | Transitional provision 3 | [transitional-3.md](transitional-3.md) | 0 |  |
 | Transitional provision 4 | [transitional-4.md](transitional-4.md) | 0 |  |
 | Transitional provision 5 | [transitional-5.md](transitional-5.md) | 0 |  |
+
+Notes from the revised edition (source and commencement notes; transitional provisions omitted as spent): [notes.json](notes.json). Enacting sections 1-2 of Cap. 128A: [enacting-act/](enacting-act/README.md).
