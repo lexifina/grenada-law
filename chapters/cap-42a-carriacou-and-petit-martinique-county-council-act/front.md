@@ -1,0 +1,1 @@
+An Act to constitute Carriacou and Petit Martinique a County and to provide for the establishment, constitution, powers, functions and duties of a Council for the County as an organ of Local Government. [Act No. 20 of 1995.] [5th April, 1995.] Preliminary
