@@ -1,0 +1,6 @@
+# Transitional provision 3. First Cabinet
+(1) The person who immediately before the commencement of this Constitution holds the office of Premier under the existing Orders shall, as from the commencement of the Constitution, hold office as Prime Minister as if he had been appointed thereto under section 58 of this Constitution.
+(2) The persons who immediately before the commencement of the Constitution hold office as Ministers (other than the Premier and the Leader of the Opposition) under the existing Constitution shall, as from the commencement of this Constitution, hold the like offices as if they had been appointed thereto under sections 58 and 66 respectively of the Constitution.
+(3) Any person holding the office of Prime Minister or other Minister by virtue of the foregoing provisions of this paragraph who, immediately before the commencement of the Constitution, was charged with responsibility for any matter or any department of government under the existing Constitution shall, as from the commencement of the Constitution, be deemed to have been assigned responsibility for such matter or department under section 60 of the Constitution.
+
+Footnote (a) S.I. 1962/1084 (1962 II, p. 1220).

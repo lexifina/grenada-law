@@ -24,6 +24,11 @@ import urllib.request
 SCANS = {
     'ia1889': {'url': 'https://www.legislation.gov.uk/ukpga/Vict/52-53/63/pdfs/ukpga_18890063_en.pdf',
                'dir': 'foreign/united-kingdom/1889-interpretation-act', 'pages': (1, 13), 'margin': 'outer'},
+    'order1973': {'url': 'https://www.legislation.gov.uk/uksi/1973/2155/pdfs/uksi_19732155_en.pdf',
+                  'dir': 'constitution/original-1973', 'pages': (1, 73), 'margin': 'column',
+                  'files': ['order-preamble', 'order-sec-001', 'order-sec-002', 'preamble']
+                  + ['sec-%03d' % i for i in range(1, 112)] + ['schedule-1', 'schedule-2', 'schedule-3']
+                  + ['transitional-%d' % i for i in range(1, 6)]},
 }
 TESS = os.environ.get('TESSERACT', 'tesseract')
 
@@ -48,8 +53,21 @@ def body_words(rows, width, margin, odd):
     """The body column's words in reading order. Old Acts print the section headings in the outer margin (right on
     odd pages, left on even ones): words wholly in the outer fifth of the page are dropped."""
     lines = {}
+    if margin == 'column':
+        # margin notes sit just outside a justified column: find the column edge from the lines' ends
+        grp = {}
+        for r in rows:
+            if r.get('level') == '5':
+                grp.setdefault((r['block_num'], r['par_num'], r['line_num']), []).append(r)
+        st = sorted(min(int(r['left']) for r in g) for g in grp.values() if len(g) > 4) or [0]
+        en = sorted(max(int(r['left']) + int(r['width']) for r in g) for g in grp.values() if len(g) > 4) or [width]
+        lm, rm = st[int(len(st) * 0.3)], en[int(len(en) * 0.7)]
+        span = int(width * 0.525)
+        lm, rm = (lm, min(rm, lm + span)) if odd else (max(lm, rm - span), rm)
     for r in rows:
         l, w = int(r['left']), int(r['width'])
+        if margin == 'column' and ((odd and l > rm + 5) or (not odd and l + w < lm - 5)):
+            continue
         if margin == 'outer' and ((odd and l >= width * 0.80) or (not odd and l + w <= width * 0.20)):
             continue
         key = (int(r['block_num']), int(r['par_num']), int(r['line_num']))
@@ -81,7 +99,7 @@ def main():
             text.append(body_words(rows, w, s['margin'], (i + 1) % 2 == 1))
         os.unlink(fh.name)
         tr = []
-        for f in sorted(os.listdir(s['dir'])):
+        for f in [x + '.md' for x in s['files']] if 'files' in s else sorted(os.listdir(s['dir'])):
             if f.endswith('.md') and f != 'README.md':
                 t = open(os.path.join(s['dir'], f), encoding='utf8').read()
                 tr += words('\n'.join(l for l in t.split('\n') if not l.startswith('#')))

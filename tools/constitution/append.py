@@ -15,6 +15,10 @@
 4. foreign/united-kingdom/1889-interpretation-act/: the Interpretation Act 1889 (52 & 53 Vict. c. 63) as enacted, named
    in s. 111(12) and (15). legislation.gov.uk publishes it only as a page scan; the text was transcribed from that scan
    and proof-read, so it is not regenerated here: tools/constitution/ukscan.py checks it word by word against a fresh OCR.
+5. constitution/original-1973/: the Grenada Constitution Order 1973 (S.I. 1973/2155) as made (the Order, the
+   Constitution as its Schedule 1 and the transitional provisions in its Schedule 2), in force 7 February 1974.
+   legislation.gov.uk publishes it only as a page scan (uksi_19732155_en.pdf); the text was transcribed from that scan
+   and proof-read, so it is not regenerated here: tools/constitution/ukscan.py order1973 checks it against a fresh OCR.
 Standard library only.
 """
 import argparse, hashlib, os, re, subprocess, urllib.request

@@ -1,0 +1,3 @@
+# Transitional provision 5. Interpretation
+(1) In this Schedule— "the Constitution" means the Constitution set out in Schedule 2 to this Order; "the existing Constitution" means the Constitution in force immediately before the commencement of this Order; "the former Council" means the Legislative Council established by the former Orders; "the former Orders" means the Orders mentioned in Schedule 1 to the Grenada Constitution Order 1967.
+(2) The provisions of section 111 of the Constitution shall apply for the purposes of interpreting this Schedule and otherwise in relation thereto as they apply for the purposes of interpreting and in relation to the Constitution.
