@@ -1,0 +1,1 @@
+An Act to establish the Airports Authority as a body corporate with power to manage, control and supervise airports, and to promote the use of such airports in the national interest. [Act No. 9 of 1985 amended by Act No. 13 of 1987, SRO 22 of 1987, Act No. 21 of 1990, Act No. 51 of 1991, Act No. 9 of 1998, Act No. 7 of 2008.] [17th May, 1985.]

@@ -1,0 +1,7 @@
+# 17D. Audit by Director of Audit and report to the House of Representatives
+(1) Not later than three months after receipt of the financial statements and annual report from the Board, the Director of Audit shall audit the financial statements in accordance with the Audit Act, Chapter 22A.
+(2) Without delay after the completion of his or her audit of the Authority, the Director of Audit shall submit a copy of this report together with the financial statements and annual report to the Minister, the Minister of Finance and the Board.
+(3) The Minister of Finance shall, not later than seven days after the House of Representatives first meets after he or she has received the report together with the financial statements and annual report of the Authority, lay it before the House of Representatives.
+Airports Authority Act – Subsidiary Legislation
+(4) If the Minister of Finance fails to lay the report together with the financial statements and the annual report of the Authority before the House of Representatives in accordance with subsection (3), the Director of Audit shall transmit the report, the financial statements and the annual report to the Speaker who shall, as soon as practicable, present them to the House of Representatives.
+(5) As soon as reasonably practicable after the report together with the financial statements and the annual report of the Authority have been laid before the House of Representatives, the Board shall cause the report, the financial statements and the annual report of the Authority to be published in the Gazette.
