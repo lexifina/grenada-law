@@ -1,0 +1,1 @@
+An Act relating to the civil liabilities and rights of the Crown and to civil proceedings by and against the Crown; to the civil liabilities of persons other than the Crown in certain cases involving the affairs or property of the Crown, and for connected purposes. [Amended by SRO 7 of 1959.] [15th April, 1959.] Substantive Law
