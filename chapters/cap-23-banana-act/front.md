@@ -1,0 +1,1 @@
+An Act to establish a statutory body to control the production of bananas, and for purposes incidental thereto. [Cap. 25 of 1958 amended by Act No. 9 of 1971, Act No. 22 of 1972, Act No. 41 of 1979, Act No. 4 of 1984, Act No. 10 of 1990, Act No. 15 of 1992, Act No. 42 of 1994, Act No. 3 of 1997, Act No. 24 of 2000.] [16th March, 1955.]
