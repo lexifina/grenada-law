@@ -1,0 +1,1 @@
+An Act to regulate and control cinematograph and other exhibitions, and to provide for connected matters. [Act No. 25 of 1963 amended by SRO 16 of 1964, Act No. 1 of 1967, Act No. 14 of 1973.] [25th January, 1964.] Preliminary
