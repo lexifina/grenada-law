@@ -1,0 +1,1 @@
+An Act to provide for the establishment of a growers’ association to control the production and marketing of cotton intended for export, and for connected purposes. [Act No. 24 of 1966 amended by Act No. 10 of 1990.] [8th October, 1966.]
