@@ -1,0 +1,1 @@
+An Act to make provisions for the establishment and operations of semi-autonomous Executive Agencies within the ambit of Government Ministries for the purpose of providing public services in selected areas in a more efficient and effective manner, and for related matters. [Act No. 4 of 2008.] [20th March, 2008.] Preliminary
