@@ -1,0 +1,1 @@
+An Act to provide for the imposition and collection of excise tax on imported and locally manufactured goods, as part of the programme of tax reform pursuant to the introduction of Value Added Tax, and for related matters. [Act No. 4 of 2010.] [1st February, 2010.] Preliminary
