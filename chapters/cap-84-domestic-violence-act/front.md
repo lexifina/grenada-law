@@ -1,0 +1,1 @@
+An Act to provide greater protection for victims of domestic violence, and to make provision for the granting of protection orders, and for matters incidental thereto and connected therewith. [Act No. 19 of 2010 amended by SRO 15 of 2011.] [16th May, 2011.] Preliminary
