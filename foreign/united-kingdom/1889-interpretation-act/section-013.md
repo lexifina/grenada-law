@@ -6,7 +6,7 @@
 
 (2.) The expression “Court of Appeal,” when used with reference to England or Ireland, shall mean Her Majesty’s Court of Appeal in England or Ireland, as the case may be.
 
-(3.) The expression “High Court,’ when used with reference to England or Ireland, shall mean Her Majesty's High Court of Justice in England or Ireland, as the case may be.
+(3.) The expression “High Court,’ when used with reference to England or Ireland, shall mean Her Majesty’s High Court of Justice in England or Ireland, as the case may be.
 
 (4.) The expression “court of assize” shall, as respects England, Wales, and Ireland, mean a court of assize, a court of oyer and terminer, and a court of gaol delivery, or any of them, and shall, as respects England and Wales, include the Central Criminal Court.
 
@@ -14,11 +14,11 @@
 
 (6.) The expression “the Summary Jurisdiction Act, 1848,” shall mean the Act of the session of the eleventh and twelfth years of the reign of Her present Majesty, chapter forty-three, intituled “An Act to facilitate the performance of the “duties of justices of the peace out of sessions within “England and Wales with respect to summary convictions “and orders.”
 
-(7.) The expression “the Summary Jurisdiction (England) Acts” and the expression “the Summary Jurisdiction (English) Acts” shall respectively mean the Summary Jurisdiction Act, 1848, and the Summary Jurisdiction Act, 1879, and any Act, past or future, amending those Acts or either of them.:
+(7.) The expression “the Summary Jurisdiction (England) Acts” and the expression “the Summary Jurisdiction (English) Acts” shall respectively mean the Summary Jurisdiction Act, 1848, and the Summary Jurisdiction Act, 1879, and any Act, past or future, amending those Acts or either of them.
 
 (8.) The expression “the Summary Jurisdiction (Scotland) Acts” shall mean the Summary Jurisdiction (Scotland) Acts, 1864 and 1881, and any Act, past or future, amending those Acts or either of them.
 
-(9.) The expression “the Summary Jurisdiction (Ireland) Acts” shall mean, as respects the Dublin Metropolitan Police District, the Acts regulating the powers and duties of justices of the peace or of the police of that district, and as respects any other part of Ireland, the Petty Sessions (Ireland) Act, 1851. and any Act, past or future, amending the same.
+(9.) The expression “the Summary Jurisdiction (Ireland) Acts” shall mean, as respects the Dublin Metropolitan Police District, the Acts regulating the powers and duties of justices of the peace or of the police of that district, and as respects any other part of Ireland, the Petty Sessions (Ireland) Act, 1851, and any Act, past or future, amending the same.
 
 (10.) The expression “the Summary Jurisdiction Acts” when used in relation to England or Wales shall mean the Summary Jurisdiction (England) Acts, and when used in relation to Scotland the Summary Jurisdiction (Scotland) Acts, and when used in relation to Ireland the Summary Jurisdiction (Ireland) Acts.
 

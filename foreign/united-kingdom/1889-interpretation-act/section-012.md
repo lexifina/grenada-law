@@ -4,11 +4,11 @@
 
 12. In this Act, and in every other Act whether passed before or after the commencement of this Act, the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
 
-(1.) The expression “the Lord Chancellor” shall, except when used with reference to Ireland only, mean the Lord High Chancellor of Great Britain for the time being, and when used with reference to Ireland only, shall mcan the Lord Chancellor of Ireland for the time being.
+(1.) The expression “the Lord Chancellor” shall, except when used with reference to Ireland only, mean the Lord High Chancellor of Great Britain for the time being, and when used with reference to Ireland only, shall mean the Lord Chancellor of Ireland for the time being.
 
-(2.) The expression “the Treasury” shall mean the Lord High Treasurer for the time being or the Commissioners for the time being of Her Majesty's Treasury.
+(2.) The expression “the Treasury” shall mean the Lord High Treasurer for the time being or the Commissioners for the time being of Her Majesty’s Treasury.
 
-(3.) The expression “Secretary of State” shall mean one of Her Majesty's Principal Secretaries of State for the time being.
+(3.) The expression “Secretary of State” shall mean one of Her Majesty’s Principal Secretaries of State for the time being.
 
 (4.) The expression “the Admiralty” shall mean the Lord High Admiral of the United Kingdom for the time being, or the Commissioners for the time being for executing the office of Lord High Admiral of the United Kingdom.
 
@@ -40,6 +40,6 @@
 
 (18.) The expression “the Bank of England” shall mean, as circumstances require, the Governor and Company of the Bank of England or the bank of the Governor and Company of the Bank of England.
 
-(19.) The expression “the Bank of Ireland” shall mean, as circumstances require, the Governor and Company of the Bank of Ireland, or the bank of the Governor and Company of the Bank of Ireland. '
+(19.) The expression “the Bank of Ireland” shall mean, as circumstances require, the Governor and Company of the Bank of Ireland, or the bank of the Governor and Company of the Bank of Ireland.
 
 (20.) The expression “consular officer” shall include consul-general, consul, vice-consul, consular agent, and any person for the time authorised to discharge the duties of consul-general, consul, or vice-consul.

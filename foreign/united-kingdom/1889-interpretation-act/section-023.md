@@ -8,4 +8,4 @@ The expression “Lands Clauses Acts” shall mean—
 
 (b) as respects Scotland, the Lands Clauses Consolidation (Scotland) Act, 1845, and the Lands Clauses Consolidation Acts Amendment Act, 1860, and any Acts for the time being in force amending the same; and
 
-(c) as respects Ireland, the Lands Clauses Consolidation Act, 1845. the Lands Clauses Consolidation Acts Amendment Act, 1860, the Railways Act (Ireland), 1851, the Railways Act (Ireland), 1860, the Railways Act (Ireland), 1864, and the Railways Traverse Act, and any Acts for the time being in force amending the same,
+(c) as respects Ireland, the Lands Clauses Consolidation Act, 1845, the Lands Clauses Consolidation Acts Amendment Act, 1860, the Railways Act (Ireland), 1851, the Railways Act (Ireland), 1860, the Railways Act (Ireland), 1864, and the Railways Traverse Act, and any Acts for the time being in force amending the same.

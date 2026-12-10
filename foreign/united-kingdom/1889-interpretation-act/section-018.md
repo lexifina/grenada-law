@@ -1,6 +1,6 @@
 # Section 18
 
-18. In this Act, and in every Act passed after the commencement of this Act, the following expressions shall, unless the contrary intention appears, have the mearings hereby respectively assigned to them, namely:—
+18. In this Act, and in every Act passed after the commencement of this Act, the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
 
 (1.) The expression “British Islands” shall mean the United Kingdom, the Channel Islands, and the Isle of Man.
 

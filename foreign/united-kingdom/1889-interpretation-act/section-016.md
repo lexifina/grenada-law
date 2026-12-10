@@ -8,4 +8,4 @@
 
 (3.) The expression “board of guardians” shall, as respects Ireland, mean a board of guardians elected under the Act of the Session of the first and second years of the reign of Her present Majesty, chapter fifty-six, intituled “An Act for the “more effectual relief of the destitute poor in Ireland,” and the Acts amending the same, and shall include any body of persons appointed by the Local Government Board for Ireland to carry into execution the provisions of those Acts.
 
-(4.) The expression “poor law union” shall, as respects Ireland, mean any townland or place or union, or townlands or places, for which there is a separate board of guardians,
+(4.) The expression “poor law union” shall, as respects Ireland, mean any townland or place or union, or townlands or places, for which there is a separate board of guardians.
