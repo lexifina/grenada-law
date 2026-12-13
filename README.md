@@ -9,7 +9,7 @@ The law of Grenada as a git history: one file per section, one commit per versio
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Grenada's national law, which global-law reads at `grenada/national/acts/`.
 
-**What is in it now:** seven acts built first (1,677 provisions) and, from the Laws of Grenada site, 224 more chapters of the Revised Laws (`chapters/`), 23 Acts as enacted (`acts/`) and 573 Statutory Rules and Orders (`sro/`), one commit each; see [`STRUCTURE.md`](STRUCTURE.md).
+**What is in it now:** seven acts built first (1,677 provisions) and, from the Laws of Grenada site, 224 more chapters of the Revised Laws (`chapters/`), 23 Acts as enacted (`acts/`) and 573 Statutory Rules and Orders (`sro/`), one commit each; see [`STRUCTURE.md`](STRUCTURE.md). 39 more chapters (Caps. 7 to 95A, among them the Banking, Civil Procedure, Education, Domestic Violence and Child (Protection and Adoption) Acts) were read from a secondary copy of the same site's PDF text (see Sources). The site lists 504 chapters of the Revised Laws; 345 of them are here.
 
 Each act is a folder named after it, with one file per section and one per schedule or appendix, and a `README.md` listing its provisions (`employment-act/sec-056.md` is section 56 of the Employment Act, annual leave). The Constitution is in `constitution/`, with its preamble, Appendices 1 to 3 and the transitional provisions.
 
@@ -72,6 +72,7 @@ Every version is credited to the publisher, `Laws of Grenada (laws.gov.gd)`, as 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
 | [Laws of Grenada](https://laws.gov.gd) (Government of Grenada) | Official legislation site | no, the current consolidation only, as PDF | Each act's text and the commencement date it prints |
+| [Hugging Face dataset endomorphosis/ipfs_grenada_laws](https://huggingface.co/datasets/endomorphosis/ipfs_grenada_laws) | Secondary copy: a third party's text extraction of the Laws of Grenada chapter PDFs (September 2026) | no | 39 chapters (Caps. 7 to 95A) not otherwise built; each commit names the laws.gov.gd PDF, is dated by the day the chapter prints under its long title and carries `Source-status: secondary copy`; read on 13 December 2026 |
 
 ## Licence
 
