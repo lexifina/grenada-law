@@ -11,7 +11,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** seven acts built first (1,677 provisions) and, from the Laws of Grenada site, 224 more chapters of the Revised Laws (`chapters/`), 23 Acts as enacted (`acts/`) and 573 Statutory Rules and Orders (`sro/`), one commit each; see [`STRUCTURE.md`](STRUCTURE.md). 39 more chapters (Caps. 7 to 95A, among them the Banking, Civil Procedure, Education, Domestic Violence and Child (Protection and Adoption) Acts) were read from a secondary copy of the same site's PDF text (see Sources). The site lists 504 chapters of the Revised Laws; 345 of them are here.
 
-Each act is a folder named after it, with one file per section and one per schedule or appendix, and a `README.md` listing its provisions (`employment-act/sec-056.md` is section 56 of the Employment Act, annual leave). The Constitution is in `constitution/`, with its preamble, Appendices 1 to 3 and the transitional provisions.
+Each act is a folder named after it, with one file per section and one per schedule or appendix, and a `README.md` listing its provisions (`chapters/employment-act/sec-056.md` is section 56 of the Employment Act, annual leave). The Constitution is in `constitution/`, with its preamble, Appendices 1 to 3 and the transitional provisions.
 
 The text is in English, as the Laws of Grenada PDFs print it.
 
@@ -19,9 +19,9 @@ The text is in English, as the Laws of Grenada PDFs print it.
 
 | Question | Command |
 | --- | --- |
-| Every change to section 56 of the Employment Act | `git log -p --word-diff -- employment-act/sec-056.md` |
-| Who is credited with each line of section 56? | `git blame employment-act/sec-056.md` |
-| Every version of the Employment Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- employment-act ':!*/README.md'` |
+| Every change to section 56 of the Employment Act | `git log -p --word-diff --follow -- chapters/employment-act/sec-056.md` |
+| Who is credited with each line of section 56? | `git blame chapters/employment-act/sec-056.md` |
+| Every version of the Employment Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- chapters/employment-act employment-act ':!*/README.md'` |
 | Section 56 as in force on 1 January 2026 | `python tools/on.py 2026-01-01 employment-act 56` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add grenada/national/acts
-python3 tools/law.py show 2026-01-01 grenada/national/acts/employment-act/sec-056.md
+python3 tools/law.py show 2026-01-01 grenada/national/acts/chapters/employment-act/sec-056.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).

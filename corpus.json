@@ -15,7 +15,7 @@
  "record_note": "Publisher: Laws of Grenada (laws.gov.gd).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "file": "(?:chapters/)?([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
   "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
  }
 }

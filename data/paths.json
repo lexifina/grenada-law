@@ -1,0 +1,13 @@
+{
+"layout": "law folders inside their kind folder",
+"since": "2026-12-17",
+"note": "Law folders that sat at the top of the repository until 2026-12-17 moved into their kind folder then; paths maps each old top-level folder (the act id) to its folder now. Every other folder kept its path.",
+"paths": {
+"companies-act": "chapters/companies-act",
+"criminal-code": "chapters/criminal-code",
+"criminal-procedure-code": "chapters/criminal-procedure-code",
+"employment-act": "chapters/employment-act",
+"evidence-act": "chapters/evidence-act",
+"interpretation-act": "chapters/interpretation-act"
+}
+}
